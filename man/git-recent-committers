@@ -1,0 +1,10 @@
+# git-recent-committers(1)
+
+## SYNOPSIS
+`git recent-committers` [-n <days>]
+
+## DESCRIPTION
+Affiche la liste des contributeurs ayant fait des commits durant les N derniers jours.
+
+## OPTIONS
+-n <days>: Nombre de jours à vérifier (par défaut: 7).
